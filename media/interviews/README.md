@@ -10,3 +10,7 @@ A record of third-party interviews featuring Shen Xu. Entries link to the origin
 | Leaders Perception | **How Shen Xu Adapted CATT China as Marketing Demands Changed** | Marketing strategy and adaptation at CATT China | [Read the interview](https://leadersperception.com/how-shen-xu-adapted-catt-china-as-marketing-demands-changed/) |
 
 _Leaders Perception publication date not independently verified. SCMP publication date verified on the publisher page._
+
+## Secondary Coverage & Syndication
+
+- [SCMP interview — secondary distribution register](secondary-coverage.md): verified reproduction and news briefing listings, distinguished from independent editorial interviews.
