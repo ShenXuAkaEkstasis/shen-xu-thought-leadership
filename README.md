@@ -43,6 +43,11 @@ A static, zero-dependency editorial website built as a review preview for a pers
 
 - **Business Insider (Markets Insider)** — [Shen Xu Receives a 2026 Global Recognition Award for Advancing AI-Mediated Decision Systems and Economic Coordination Frameworks](https://markets.businessinsider.com/news/stocks/shen-xu-receives-a-2026-global-recognition-award-for-advancing-ai-mediated-decision-systems-and-economic-coordination-frameworks-1036283725). Award announcement distributed as a press release; distinct from independent editorial interviews, and not independent validation of the research frameworks. [Official award recipient profile](https://globalrecognitionawards.org/winners/2026/shen-xu-recognized-with-a-2026-global-recognition-award/).
 
+
+## Professional experience — employer press release
+
+- **February 3, 2025 | GlobeNewswire (source: TSplus)** — [TSplus and Cogito Software Unite for Enhanced Market Growth in China](https://www.globenewswire.com/news-release/2025/02/03/3019434/0/en/TSplus-and-Cogito-Software-Unite-for-Enhanced-Market-Growth-in-China.html). The announcement names Shen Xu as a member of the Shanghai subsidiary’s dedicated operational team, responsible for marketing: “Shen Xu — Managing marketing efforts.” Employer-issued press release distributed via GlobeNewswire; evidence of his China market expansion role, not independent editorial coverage or research validation. Original page and named attribution verified December 4, 2026.
+
 ## Files
 
 - `index.html` — accessible semantic content and source links
