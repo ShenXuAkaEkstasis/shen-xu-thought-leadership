@@ -85,3 +85,8 @@ Authored technical community articles by Shen Xu. Community publication does not
 [Publisher](https://www.elivapress.com/en/book/book-7580878807) · [Readings (Australia) — bookseller listing](https://www.readings.com.au/product/9789999353236/from-search-to-agentic-commerce--shen-xu--2026--9789999353236) · [Orell Füssli (Switzerland) — bookseller listing](https://www.orellfuessli.ch/shop/home/artikeldetails/A1082392009) · [ThriftBooks (United States) — bookseller listing](https://www.thriftbooks.com/w/from-search-to-agentic-commerce-attribution-collapse-agentic-search-decision-authority-and-a2a-markets_shen-xu/60822373/) · [Fishpond (Australia) — bookseller listing](https://www.fishpond.com.au/Books/From-Search-to-Agentic-Commerce-Shen-Xu/9789999353236)
 
 These retail listings document bibliographic discoverability and distribution channels, not sales figures, independent reviews, or academic endorsement.
+
+## Professional judging and evaluation
+
+- **2027 IMPACT Awards — Judge (Simpler Media Group).** Judge access granted and submissions assigned for review. [Official awards program](https://www.simplermedia.com/impact-awards/). Individual appointment and assignment confirmations are held privately; this entry does not claim completed judging.
+- **Business Intelligence Group (BIG) — Judge, judging panel (December 2026).** [Official public judge profile — Shen Xu](https://judges.bintelligence.com/shen-xu). Panel registration confirmed; no specific award assignment or completed judging is claimed at this stage.
