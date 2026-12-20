@@ -80,6 +80,7 @@ Authored technical community articles by Shen Xu. Community publication does not
 
 ### Chinese-language community articles · November–December 2026
 
+- 2026-12-20 · Alibaba Cloud · [从智能体搜索到智能体商业：ASO、DAE 与 A2A Commerce 的整合理论框架](https://developer.aliyun.com/article/1802229)
 - 2026-12-20 · Alibaba Cloud · [从 ChatGPT for Marketing 看营销行业的价值重构：判断力、匹配能力与专业溢价](https://developer.aliyun.com/article/1802219)
 - 2026-12-18 (updated 2026-12-19) · Tencent Cloud · [AI 获客能比客户的第一封询价邮件早多久？](https://cloud.tencent.com/developer/article/2815353)
 - 2026-12-17 · Alibaba Cloud · [从2026年关键行业节点看2027年A2A商务：基础设施演进、商业竞争与决策权迁移](https://developer.aliyun.com/article/1800762)
